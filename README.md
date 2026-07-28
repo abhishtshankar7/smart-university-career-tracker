@@ -44,6 +44,9 @@ docker compose up --build
 This project is being built milestone by milestone. See
 [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md) for what's done and what's next.
 
+A Postman collection for manually exercising the API lives at
+[`docs/postman/smart-university-tracker.postman_collection.json`](docs/postman/smart-university-tracker.postman_collection.json).
+
 ## Project structure
 
 ```
